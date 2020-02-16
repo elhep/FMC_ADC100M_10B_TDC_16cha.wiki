@@ -14,3 +14,6 @@ Module features:
    * 10-Bit,100-MSPS,16-Channels
    * 12-Bit,80-MSPS,16-Channels
 - parallel ADC and TDC operation (HPC connector required)
+
+![](https://user-images.githubusercontent.com/4325054/74607213-3a07c580-50d7-11ea-8b90-5a510e782b97.jpg)
+![](https://user-images.githubusercontent.com/4325054/74607215-3c6a1f80-50d7-11ea-8b3f-86fbd334e0af.jpg)
